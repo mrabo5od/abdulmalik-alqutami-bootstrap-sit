@@ -1,0 +1,22 @@
+.main-heading {
+    color: blue;
+    text-align: center;
+    margin-top: 50px;
+    border: #74aee9 2px solid;
+}
+.btn{
+    background-color: #ff5733;
+    color: rgb(133, 23, 23);
+}
+.nav-btn{
+    background-color: #33ff57;
+    color: rgb(167, 42, 59);
+}
+.nav-btn:hover{
+    background-color: #a7286e;
+    color: white;
+}
+.navbar-brand img{
+   width: 100px;
+   height: 70px;
+}
